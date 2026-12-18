@@ -42,7 +42,7 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
-outputs: |
+# outputs:
     # dist/github-contribution-grid-snake.svg
     # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-    dist/github-snake-dark.svg?color_snake=#뱀RGB값&color_dots=#잔디RGB값,#잔디RGB값,#잔디RGB값,#잔디RGB값,#잔디RGB값,#잔디RGB값
+    # dist/github-snake-dark.svg?color_snake=#뱀RGB값&color_dots=#잔디RGB값,#잔디RGB값,#잔디RGB값,#잔디RGB값,#잔디RGB값,#잔디RGB값
